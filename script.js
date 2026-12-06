@@ -36,7 +36,8 @@ const INVITADOS = [
   { nombre: 'Pilar',                  pases: 1, seccion: 'amistades', grupo: 'amigo' },
   { nombre: 'Alexandra',              pases: 1, seccion: 'amistades', grupo: 'amigo' },
   { nombre: 'Wendy',                  pases: 1, seccion: 'amistades', grupo: 'amigo' },
-  { nombre: 'Fátima',                 pases: 1, seccion: 'amistades', grupo: 'amigo' }
+  { nombre: 'Fátima',                 pases: 1, seccion: 'amistades', grupo: 'amigo' },
+  { nombre: 'Daysi y esposo',         pases: 2, seccion: 'amistades', grupo: 'amigo' }
 ];
 const unirNombres = (arr) => arr.length < 2 ? (arr[0] || '') : arr.slice(0, -1).join(', ') + ' y ' + arr[arr.length - 1];
 const SECCIONES = { yafreissy: 'Familia de Yafreissy', anderson: 'Familia de Anderson', amistades: 'Amistades' };
