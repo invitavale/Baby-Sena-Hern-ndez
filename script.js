@@ -15,6 +15,8 @@ const INVITADOS = [
   { nombre: 'Hermana Nachely',        pases: 1, seccion: 'yafreissy', grupo: 'familia' },
   { nombre: 'Evelyn',                 pases: 1, seccion: 'yafreissy', grupo: 'familia' },
   { nombre: 'Abuela Milagros',        pases: 1, seccion: 'yafreissy', grupo: 'familia' },
+  { nombre: 'Alexis, Julio, Anel y madrina Paola', pases: 4, seccion: 'yafreissy', grupo: 'familia',
+    miembros: ['Alexis', 'Julio', 'Anel', 'Madrina Paola'] },
 
   // Familia de Anderson
   { nombre: 'Yenny y esposo',         pases: 2, seccion: 'anderson', grupo: 'familia' },
